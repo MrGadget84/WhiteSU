@@ -2,8 +2,8 @@
 set -eu
 
 GKI_ROOT=$(pwd)
-OWNER="pershoot"
-REPO="KernelSU-Next"
+OWNER="MrGadget84"
+REPO="WhiteSU"
 
 display_usage() {
     echo "Usage: $0 [--cleanup | <commit-or-tag>]"
